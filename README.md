@@ -16,8 +16,10 @@ This was separated from my [MHWs Research repository](https://github.com/XenonBa
 | 22           | Resident Evil 4 Remake / Street Fighter 6                                            |
 | 24           | Dragon's Dogma 2                                                                     |
 | 29           | Monster Hunter Wilds (pre-TU4)                                                       |
-| 35           | Resident Evil 9 / PRAGMATA SKETCHBOOK DEMO / Monster Hunter Stories 3 Trial Version  |
+| 35           | Resident Evil 9 / PRAGMATA / Monster Hunter Stories 3                                |
+| 36           | Onimusha: Way of the Sword                                                           |
 | 102          | Monster Hunter Wilds (post-TU4)                                                      |
+| 105          | Monster Hunter Wilds Ascendance OBT                                                  |
 
 ## Sections
 | ID     | Description (unofficial)| Common Suffixes                                | Supported?               |
