@@ -431,13 +431,11 @@ typedef struct
     { hash           SourceHash <name="Source: Hash", comment="Hash here is read from file directly.">; }
     if (Version >= 105)
     {
-        int32        UnknownInt32;
+        uint32        UnknownUInt32;
+        uint32        UnknownUInt32;
     }
-    else
-    {
-        uint16       ComplexMappingInfoCount <fgcolor=cLtGreen>;
-        uint16       UnknownUInt16 <fgcolor=cLtBlue>;
-    }
+    uint16           ComplexMappingInfoCount <fgcolor=cLtGreen>;
+    uint16           UnknownUInt16 <fgcolor=cLtBlue>;
     UpdateTimingID   UpdateTiming <name="UnknownUInt8 (UpdateTiming?)", comment="Not sure.">;
     TransformIDSrc   Transformation <name="UnknownUInt8 (Transformation?)", comment="Not sure.">;
     AxisID           SourceAxis <name="Source: Axis">;
@@ -449,12 +447,6 @@ typedef struct
     range3           MapFromRange <name="MapFrom: Range">;
     range3           MapToRange <name="MapTo: Range">;
     vec4             UnknownVector4D;
-    if (Version >= 105)
-    {
-        uint16       ComplexMappingInfoCount <fgcolor=cLtGreen>;
-        uint16       UnknownUInt16 <fgcolor=cLtBlue>;
-        float        UnknownFloat32;
-    }
     
     returnPos = FTell();
     FSeek(ComplexMappingInfoOffset);
